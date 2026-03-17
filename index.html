@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Journalist Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Journalist portfolio with articles, photos, and media coverage." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="logo" id="siteLogoWrapper">
+        <img src="" alt="Logo" id="siteLogo" />
+        <span id="siteTitle">Journalist Portfolio</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#articles" class="nav-link">Articles</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="main-content" role="main">
+    <!-- Views injected by app.js -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p id="footerText">© <span id="footerYear"></span> <span id="footerSiteName"></span>. All rights reserved.</p>
+      <a href="#admin" class="secret-admin-link" id="secretAdminLink" title="Admin">• • •</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
